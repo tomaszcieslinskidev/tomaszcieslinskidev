@@ -15,12 +15,13 @@ Outside of day-to-day delivery, I'm especially into cybersecurity, software arch
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,nextjs,kubernetes" alt="Java, Spring, TypeScript, Angular, Next.js, Kubernetes" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,nextjs,kubernetes,rust" alt="Java, Spring, TypeScript, Angular, Next.js, Kubernetes, Rust" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/SAP%20Commerce-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Commerce" />
   <img src="https://img.shields.io/badge/Application%20Security-8B0000?style=for-the-badge" alt="Application Security" />
   <img src="https://img.shields.io/badge/AI%20Architecture-5A3FC0?style=for-the-badge" alt="AI Architecture" />
+  <img src="https://img.shields.io/badge/Rust-AI--assisted%20development-b7603b?style=for-the-badge&logo=rust&logoColor=white" alt="Rust, AI-assisted development" />
 </p>
 
 ## 🤖 AI tools
