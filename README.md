@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tomasz%20Cie%C5%9Bli%C5%84ski&fontSize=48&desc=Senior%20Software%20Engineer%20%7C%20Application%20Security&fontAlignY=36&descAlignY=60" width="100%" alt="Tomasz Cieśliński, Senior Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tomasz%20Cie%C5%9Bli%C5%84ski&fontSize=48&animation=fadeIn&fontAlignY=36&desc=Senior%20Software%20Engineer%20%7C%20Application%20Security&descAlignY=60" width="100%" alt="Tomasz Cieśliński, Senior Software Engineer" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Java+%26+SAP+Commerce+on+the+backend;Angular+%26+Next.js+on+the+frontend;Application+security;AI-assisted+development+with+Claude+and+Cursor" alt="Java and SAP Commerce, Angular and Next.js, application security, AI-assisted development" />
 </p>
 
 ## 👋 About me
@@ -17,6 +21,13 @@ Outside of day-to-day delivery, I'm especially into cybersecurity, software arch
   <img src="https://img.shields.io/badge/SAP%20Commerce-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Commerce" />
   <img src="https://img.shields.io/badge/Application%20Security-8B0000?style=for-the-badge" alt="Application Security" />
   <img src="https://img.shields.io/badge/AI%20Architecture-5A3FC0?style=for-the-badge" alt="AI Architecture" />
+</p>
+
+## 🤖 AI tools
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 </p>
 
 ## 🚀 Projects
